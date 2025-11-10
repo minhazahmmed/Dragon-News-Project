@@ -3,8 +3,12 @@ import HomeLayout from "../Layout/HomeLayout";
 import Home from "../Component/HomeLayout/Pages/Home";
 import CategoryNews from "../Component/HomeLayout/Pages/CategoryNews";
 
+
+
 const router = createBrowserRouter(
+   
     [
+        
         {
             path: '/',
             Component: HomeLayout,
@@ -12,7 +16,7 @@ const router = createBrowserRouter(
                 {
                     path: '/',
                     Component: Home,
-                    
+
                     
                 },
                 {
