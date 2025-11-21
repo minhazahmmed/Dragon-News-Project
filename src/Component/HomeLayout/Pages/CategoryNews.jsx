@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { useLoaderData, useParams } from 'react-router';
-import NewsDetails from '../NewsDetails';
+
+import NewsCard from '../NewsCard';
 
 const CategoryNews = () => {
      const {id} =  useParams();
@@ -23,7 +24,7 @@ const CategoryNews = () => {
     return (
         <div>
             Category news {categoryNews.length} 
-            <NewsDetails newsData = {categoryNews}/>
+            <NewsCard newsData = {categoryNews}/>
 
 
         </div>

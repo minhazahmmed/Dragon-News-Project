@@ -11,7 +11,7 @@ const Categories = () => {
             <h2 className='font-bold'>All Categories ({categories.length})</h2>
             <div className='grid grid-cols-1 mt-5 gap-3'>
                 {categories.map((category) => (
-                    <NavLink
+                    <NavLink key={category.id}
                     to={`/category/${category.id}`}
                     className='btn bg-white border-none hover:bg-base-300 font-semibold text-accent'
                     
